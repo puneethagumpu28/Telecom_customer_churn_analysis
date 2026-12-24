@@ -16,8 +16,6 @@ An exploratory data analysis and machine learning project using telecom customer
 4. Does payment method vary between customers who cancel and those who remain?
 5. How does senior citizen status relate to service cancellation?
 
-*Note: These are the initial questions based on the project brief and README draft. We should verify them against the actual R Markdown analysis before publishing.*
-
 ## Machine learning models
 
 The project develops and compares three classification algorithms:
